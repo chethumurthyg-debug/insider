@@ -1,0 +1,4 @@
+project_id = "insiderwatch"
+
+[functions.insider-chat]
+verify_jwt = false
